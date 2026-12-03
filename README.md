@@ -16,3 +16,5 @@ Notebooks de TP du cours d'analyse numérique de la L3 Mathématiques de CYU.
 - TP3
   - énoncé [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/fdussap/L3_analyse_num_binder/HEAD?urlpath=%2Fdoc%2Ftree%2FTP3.ipynb)
   - corrigé [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/fdussap/L3_analyse_num_binder/HEAD?urlpath=%2Fdoc%2Ftree%2FTP3_corr.ipynb)
+- TP4
+  - énoncé [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/fdussap/L3_analyse_num_binder/HEAD?urlpath=%2Fdoc%2Ftree%2FTP4.ipynb)
